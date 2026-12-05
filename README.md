@@ -122,6 +122,10 @@ Or DM me on [twitter](https://twitter.com/AtomJamesScott) for a ~~fast~~ respons
 
 - NHL Game Data [[link](https://www.kaggle.com/martinellis/nhl-game-data)]
 
+**Mixed Martial Arts**
+
+- UFCalendar MMA Fight Data API: UFC, PFL, OKTAGON, BKFC, RIZIN and KSW events, results, round stats, judges' scorecards (free plan: 100 requests/month) [[link](https://api.ufcalendar.com/docs)]
+
 **Other**
 
 - FiveThirtyEight [[link](https://github.com/fivethirtyeight/data)]
