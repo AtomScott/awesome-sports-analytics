@@ -101,6 +101,7 @@ Or DM me on [twitter](https://twitter.com/AtomJamesScott) for a ~~fast~~ respons
 - FIFA World Cup [[link](https://www.kaggle.com/abecklas/fifa-world-cup)]
 - International football results from 1872 to 2020 [[link](https://www.kaggle.com/martj42/international-football-results-from-1872-to-2017)]
 - Wyscout (paid)
+- Footalytics accuracy ledger [[link](https://footalytics.farvor.com/accuracy)] - Public, graded record of locked pre-match football predictions (win/draw/loss, over 2.5 goals, BTTS, correct score) with a downloadable settled-results CSV
 
 **Basketball** 
 
